@@ -1,0 +1,121 @@
+# Claude Certified Architect — Foundations (CCA-F)
+
+A study repository for the Anthropic Claude Certified Architect Foundations certification exam.
+
+## Exam At a Glance
+
+| Detail | Info |
+|---|---|
+| Format | 60 scenario-based multiple-choice questions |
+| Duration | 120 minutes (no breaks, no AI assistance) |
+| Platform | ProctorFree (proctored) |
+| Passing Score | 720 / 1,000 |
+| Results | Within 2 business days (domain breakdown included) |
+| Cost | Free (first 5,000 partner employees), $99/attempt thereafter |
+
+## Exam Domains
+
+| # | Domain | Weight |
+|---|---|---|
+| 1 | Agentic Architecture & Orchestration | 27% |
+| 2 | Claude Code Configuration & Workflows | 20% |
+| 3 | Prompt Engineering & Structured Output | 20% |
+| 4 | Tool Design & MCP Integration | 18% |
+| 5 | Context Management & Reliability | 15% |
+
+> Domains 1 + 2 = 47% of the exam. Treat this as a **systems design exam**, not a prompting fundamentals test.
+
+## Exam Scenarios (4 of 6 randomly selected)
+
+1. Customer Support Resolution Agent
+2. Code Generation with Claude Code
+3. Multi-Agent Research System
+4. Developer Productivity with Claude
+5. Claude Code for CI/CD
+6. Structured Data Extraction
+
+---
+
+## Actionable Study Plan
+
+### Week 1 — Foundations (6–8 hrs)
+Complete the four core Anthropic Academy courses in order:
+
+- [ ] [Claude 101](https://academy.anthropic.com) — Claude fundamentals
+- [ ] [Building Applications with the Claude API](https://academy.anthropic.com) — API integration, streaming, auth, structured output
+- [ ] [Introduction to Model Context Protocol](https://academy.anthropic.com) — MCP protocol and tool design
+- [ ] [Claude Code in Action](https://academy.anthropic.com) — CLAUDE.md, workflows, skills, CI/CD
+
+Download the **Official Exam Guide PDF** from Skilljar and work through all 12 sample questions.
+
+---
+
+### Week 2 — Domain 1: Agentic Architecture (6–8 hrs)
+> 27% of the exam — highest value domain.
+
+- [ ] Read [Agent SDK Overview](https://docs.anthropic.com/en/docs/agents/overview) — agentic loop mechanics and subagent patterns
+- [ ] Read [Building Agents with the Claude Agent SDK](https://docs.anthropic.com/en/docs/agents/building-agents) — hooks, orchestration, sessions
+- [ ] Clone and run [Agent SDK Python examples](https://github.com/anthropics/claude-agent-sdk-python) — hooks, custom tools, fork_session
+- [ ] Paste the **Domain 1 study prompt** (in STUDY-GUIDE.md) into Claude and complete all 7 task statements
+- [ ] Build: a coordinator agent with 2 subagents, explicit context passing, a programmatic prerequisite gate, and a PostToolUse normalisation hook
+- [ ] Score 8+/10 on the Domain 1 practice questions before moving on
+
+---
+
+### Week 3 — Domains 2, 3 & 4: Claude Code + Prompting + Tools (6–8 hrs)
+
+**Domain 2 — Claude Code Configuration (20%)**
+- [ ] Read [Claude Code official docs](https://docs.anthropic.com/en/docs/claude-code/overview) — CLAUDE.md hierarchy, rules directory, slash commands, skills
+- [ ] Read [Claude Code CLI reference](https://docs.anthropic.com/en/docs/claude-code/cli-reference) — all flags including `-p`, `--output-format json`, `--allowedTools`
+- [ ] Paste the **Domain 2 study prompt** into Claude and complete all 6 task statements
+- [ ] Build: project with CLAUDE.md hierarchy, `.claude/rules/` with glob patterns, a skill using `context: fork`, and a CI script using `-p` flag
+
+**Domain 3 — Prompt Engineering & Structured Output (20%)**
+- [ ] Read [Anthropic Prompt Engineering docs](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- [ ] Read [API Tool Use documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) — `tool_use`, `tool_choice` config, JSON schema enforcement
+- [ ] Paste the **Domain 3 study prompt** into Claude and complete all 6 task statements
+- [ ] Build: an extraction pipeline using `tool_use` with required/optional/nullable fields, a validation-retry loop, and a Batch API run
+
+**Domain 4 — Tool Design & MCP Integration (18%)**
+- [ ] Read [MCP Integration for Claude Code](https://docs.anthropic.com/en/docs/claude-code/mcp)
+- [ ] Browse [MCP specification and community servers](https://modelcontextprotocol.io)
+- [ ] Read [Agent SDK TypeScript repo](https://github.com/anthropics/claude-agent-sdk-js) — tool definition patterns and structured error responses
+- [ ] Paste the **Domain 4 study prompt** into Claude and complete all 5 task statements
+- [ ] Build: two MCP tools with intentionally similar/ambiguous descriptions, then fix them — experience the before/after routing difference
+
+---
+
+### Week 4 — Domain 5 + Practice Tests (4–6 hrs)
+
+**Domain 5 — Context Management & Reliability (15%)**
+- [ ] Read [Building Agents with the Claude Agent SDK](https://docs.anthropic.com/en/docs/agents/building-agents) — context management, error propagation, escalation
+- [ ] Read [Agent SDK session docs](https://docs.anthropic.com/en/docs/agents/sessions) — `--resume`, `fork_session`, `/compact`
+- [ ] Paste the **Domain 5 study prompt** into Claude and complete all 6 task statements
+- [ ] Build: coordinator with 2 subagents, persistent case facts block, simulated timeout with structured error propagation, conflicting sources with attribution
+
+**Practice exams**
+- [ ] Complete the [official 60-question practice test](https://academy.anthropic.com) (available after registration)
+- [ ] Complete [claudecertifications.com](https://claudecertifications.com/) free practice questions
+- [ ] Udemy — 360 practice questions (60 per scenario with explanations)
+- [ ] **Target: 900+ / 1,000 before booking the real exam**
+
+---
+
+## Practice Score Benchmark
+
+| Score | Readiness |
+|---|---|
+| Below 700 | Not ready — revisit weak domains |
+| 700–799 | Borderline — more scenario practice needed |
+| 800–899 | Good — review all missed questions |
+| 900+ | Ready to book the real exam |
+
+---
+
+## Repository Structure
+
+```
+claude-code-certification/
+├── README.md           # Exam overview and actionable study plan
+└── STUDY-GUIDE.md      # Per-domain notes, exam traps, and study prompts
+```
