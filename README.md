@@ -41,10 +41,10 @@ A study repository for the Anthropic Claude Certified Architect Foundations cert
 ### Week 1 — Foundations (6–8 hrs)
 Complete the four core Anthropic Academy courses in order:
 
-- [ ] [Claude 101](https://academy.anthropic.com) — Claude fundamentals
-- [ ] [Building Applications with the Claude API](https://academy.anthropic.com) — API integration, streaming, auth, structured output
-- [ ] [Introduction to Model Context Protocol](https://academy.anthropic.com) — MCP protocol and tool design
-- [ ] [Claude Code in Action](https://academy.anthropic.com) — CLAUDE.md, workflows, skills, CI/CD
+- [ ] [Claude 101](https://anthropic.skilljar.com) — Claude fundamentals
+- [ ] [Building Applications with the Claude API](https://anthropic.skilljar.com) — API integration, streaming, auth, structured output
+- [ ] [Introduction to Model Context Protocol](https://anthropic.skilljar.com) — MCP protocol and tool design
+- [ ] [Claude Code in Action](https://anthropic.skilljar.com) — CLAUDE.md, workflows, skills, CI/CD
 
 Download the **Official Exam Guide PDF** from Skilljar and work through all 12 sample questions.
 
@@ -53,8 +53,8 @@ Download the **Official Exam Guide PDF** from Skilljar and work through all 12 s
 ### Week 2 — Domain 1: Agentic Architecture (6–8 hrs)
 > 27% of the exam — highest value domain.
 
-- [ ] Read [Agent SDK Overview](https://docs.anthropic.com/en/docs/agents/overview) — agentic loop mechanics and subagent patterns
-- [ ] Read [Building Agents with the Claude Agent SDK](https://docs.anthropic.com/en/docs/agents/building-agents) — hooks, orchestration, sessions
+- [ ] Read [Agent SDK Overview](https://code.claude.com/docs/en/agent-sdk/overview) — agentic loop mechanics and subagent patterns
+- [ ] Read [Building Agents with the Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) — hooks, orchestration, sessions
 - [ ] Clone and run [Agent SDK Python examples](https://github.com/anthropics/claude-agent-sdk-python) — hooks, custom tools, fork_session
 - [ ] Paste the **Domain 1 study prompt** (in STUDY-GUIDE.md) into Claude and complete all 7 task statements
 - [ ] Build: a coordinator agent with 2 subagents, explicit context passing, a programmatic prerequisite gate, and a PostToolUse normalisation hook
@@ -65,21 +65,21 @@ Download the **Official Exam Guide PDF** from Skilljar and work through all 12 s
 ### Week 3 — Domains 2, 3 & 4: Claude Code + Prompting + Tools (6–8 hrs)
 
 **Domain 2 — Claude Code Configuration (20%)**
-- [ ] Read [Claude Code official docs](https://docs.anthropic.com/en/docs/claude-code/overview) — CLAUDE.md hierarchy, rules directory, slash commands, skills
-- [ ] Read [Claude Code CLI reference](https://docs.anthropic.com/en/docs/claude-code/cli-reference) — all flags including `-p`, `--output-format json`, `--allowedTools`
+- [ ] Read [Claude Code official docs](https://code.claude.com/docs/en/overview) — CLAUDE.md hierarchy, rules directory, slash commands, skills
+- [ ] Read [Claude Code CLI reference](https://code.claude.com/docs/en/cli-reference) — all flags including `-p`, `--output-format json`, `--allowedTools`
 - [ ] Paste the **Domain 2 study prompt** into Claude and complete all 6 task statements
 - [ ] Build: project with CLAUDE.md hierarchy, `.claude/rules/` with glob patterns, a skill using `context: fork`, and a CI script using `-p` flag
 
 **Domain 3 — Prompt Engineering & Structured Output (20%)**
-- [ ] Read [Anthropic Prompt Engineering docs](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
-- [ ] Read [API Tool Use documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) — `tool_use`, `tool_choice` config, JSON schema enforcement
+- [ ] Read [Anthropic Prompt Engineering docs](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview)
+- [ ] Read [API Tool Use documentation](https://platform.claude.com/docs/en/docs/build-with-claude/tool-use) — `tool_use`, `tool_choice` config, JSON schema enforcement
 - [ ] Paste the **Domain 3 study prompt** into Claude and complete all 6 task statements
 - [ ] Build: an extraction pipeline using `tool_use` with required/optional/nullable fields, a validation-retry loop, and a Batch API run
 
 **Domain 4 — Tool Design & MCP Integration (18%)**
-- [ ] Read [MCP Integration for Claude Code](https://docs.anthropic.com/en/docs/claude-code/mcp)
+- [ ] Read [MCP Integration for Claude Code](https://code.claude.com/docs/en/mcp)
 - [ ] Browse [MCP specification and community servers](https://modelcontextprotocol.io)
-- [ ] Read [Agent SDK TypeScript repo](https://github.com/anthropics/claude-agent-sdk-js) — tool definition patterns and structured error responses
+- [ ] Read [Agent SDK TypeScript repo](https://github.com/anthropics/claude-agent-sdk-typescript) — tool definition patterns and structured error responses
 - [ ] Paste the **Domain 4 study prompt** into Claude and complete all 5 task statements
 - [ ] Build: two MCP tools with intentionally similar/ambiguous descriptions, then fix them — experience the before/after routing difference
 
@@ -88,13 +88,13 @@ Download the **Official Exam Guide PDF** from Skilljar and work through all 12 s
 ### Week 4 — Domain 5 + Practice Tests (4–6 hrs)
 
 **Domain 5 — Context Management & Reliability (15%)**
-- [ ] Read [Building Agents with the Claude Agent SDK](https://docs.anthropic.com/en/docs/agents/building-agents) — context management, error propagation, escalation
-- [ ] Read [Agent SDK session docs](https://docs.anthropic.com/en/docs/agents/sessions) — `--resume`, `fork_session`, `/compact`
+- [ ] Read [Building Agents with the Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) — context management, error propagation, escalation
+- [ ] Read [Agent SDK session docs](https://code.claude.com/docs/en/agent-sdk/sessions) — `--resume`, `fork_session`, `/compact`
 - [ ] Paste the **Domain 5 study prompt** into Claude and complete all 6 task statements
 - [ ] Build: coordinator with 2 subagents, persistent case facts block, simulated timeout with structured error propagation, conflicting sources with attribution
 
 **Practice exams**
-- [ ] Complete the [official 60-question practice test](https://academy.anthropic.com) (available after registration)
+- [ ] Complete the [official 60-question practice test](https://anthropic.skilljar.com) (available after registration)
 - [ ] Complete [claudecertifications.com](https://claudecertifications.com/) free practice questions
 - [ ] Udemy — 360 practice questions (60 per scenario with explanations)
 - [ ] **Target: 900+ / 1,000 before booking the real exam**
