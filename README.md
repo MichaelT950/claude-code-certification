@@ -1,6 +1,6 @@
 # Claude Certified Architect — Foundations (CCA-F)
 
-A study repository for the Anthropic Claude Certified Architect Foundations certification exam.
+[A study repository for the Anthropic Claude Certified Architect Foundations certification exam](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request).
 
 ## Exam At a Glance
 
