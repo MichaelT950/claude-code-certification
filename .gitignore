@@ -1,0 +1,14 @@
+# User-specific exam artifacts — never commit
+PERFORMANCE-IMPROVEMENT-PLAN.md
+MISSED-QUESTIONS-RETAKE.md
+CUSTOMER-SUPPORT-STUDY-BRIEF.md
+*.stash.md
+practice-exam*.txt
+practice-exam*.md
+/exams/
+
+# OS / editor detritus
+.DS_Store
+.idea/
+.vscode/
+*.swp
