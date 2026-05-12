@@ -112,10 +112,66 @@ Download the **Official Exam Guide PDF** from Skilljar and work through all 12 s
 
 ---
 
+## Workflow: after each practice exam
+
+After every practice exam, run the `log-exam-attempt` skill to update your two personal study artifacts:
+
+- `PERFORMANCE-IMPROVEMENT-PLAN.md` — cumulative trend analysis: progression table, rules derived from your misses, decision tree, per-attempt breakdown.
+- `MISSED-QUESTIONS-RETAKE.md` — retake bank of missed questions with an answer key at the bottom you can cover while drilling.
+
+**Both files are gitignored.** They are personal and should never be committed.
+
+### How it works
+
+Invoke the skill with your exam results:
+
+```
+/log-exam-attempt <path-to-results-file>
+```
+
+Or paste the results directly in chat and mention the skill. Minimum required info per miss: domain, what you picked, what was correct. Full question text and options are ideal but not required (the skill falls back to flashcard format when only excerpts are available).
+
+The skill is a coordinator that spawns two subagents in parallel (hub-and-spoke, the same pattern Domain 1 tests on):
+
+- `improvement-plan-updater` — appends a new attempt section, updates the progression table, derives new rules, flags repeat misses, revises study priorities.
+- `retake-bank-updater` — adds missed questions to Part A (full text) or Part B (flashcards), extends the answer key.
+
+On first run, both files are created from the templates in `.claude/templates/`.
+
+### Migrating hand-crafted artifacts
+
+If you already have personal `PERFORMANCE-IMPROVEMENT-PLAN.md` or `MISSED-QUESTIONS-RETAKE.md` files you maintained by hand, stash them first so the skill starts from the template:
+
+```bash
+mv PERFORMANCE-IMPROVEMENT-PLAN.md PERFORMANCE-IMPROVEMENT-PLAN.stash.md
+mv MISSED-QUESTIONS-RETAKE.md MISSED-QUESTIONS-RETAKE.stash.md
+```
+
+`*.stash.md` is gitignored, so your history stays local. You can reconcile the stash into the new structure at your own pace.
+
+---
+
 ## Repository Structure
 
 ```
 claude-code-certification/
-├── README.md           # Exam overview and actionable study plan
-└── STUDY-GUIDE.md      # Per-domain notes, exam traps, and study prompts
+├── README.md                                          # Exam overview and actionable study plan
+├── STUDY-GUIDE.md                                     # Per-domain notes, exam traps, and study prompts
+├── .gitignore                                         # Keeps personal study artifacts out of git
+└── .claude/
+    ├── skills/
+    │   └── log-exam-attempt/SKILL.md                  # Post-exam coordinator skill
+    ├── agents/
+    │   ├── improvement-plan-updater.md                # Subagent: maintains PERFORMANCE-IMPROVEMENT-PLAN.md
+    │   └── retake-bank-updater.md                     # Subagent: maintains MISSED-QUESTIONS-RETAKE.md
+    └── templates/
+        ├── PERFORMANCE-IMPROVEMENT-PLAN.template.md   # Seed for first-run users
+        └── MISSED-QUESTIONS-RETAKE.template.md        # Seed for first-run users
+```
+
+Personal (gitignored) files that appear at the repo root after your first `/log-exam-attempt` run:
+
+```
+PERFORMANCE-IMPROVEMENT-PLAN.md    # your trend analysis, grows per attempt
+MISSED-QUESTIONS-RETAKE.md         # your retake bank, grows per attempt
 ```
