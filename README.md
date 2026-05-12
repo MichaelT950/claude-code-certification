@@ -96,7 +96,7 @@ Download the **Official Exam Guide PDF** from Skilljar and work through all 12 s
 **Practice exams**
 - [ ] Complete the [official 60-question practice test](https://anthropic.skilljar.com) (available after registration)
 - [ ] Complete [claudecertifications.com](https://claudecertifications.com/) free practice questions
-- [ ] Udemy — 360 practice questions (60 per scenario with explanations)
+- [ ] [Udemy — Anthropic Claude Certified Architect: 3 Full Practice Exams](https://cognizant.udemy.com/course/anthropic-claude-certified-architect-3-full-practice-exams/) — 3 × 60-question practice exams with explanations
 - [ ] **Target: 900+ / 1,000 before booking the real exam**
 
 ---
